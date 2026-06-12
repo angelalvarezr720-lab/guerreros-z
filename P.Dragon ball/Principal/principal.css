@@ -1,0 +1,31 @@
+#Body {
+    display: flex;
+}
+
+#ContNav { /*Contenedor de navegador*/
+    padding: 0%;
+    background-color: rgba(40, 40, 40, 0.3); 
+    flex-direction: row; 
+    margin-top: 3px;
+}
+
+.border-bottom.px-2 { /*Navegador*/
+    border-color: #ffbc05 !important;
+    box-shadow: 0px 5px 5px rgba(83, 83, 83, 0.9); 
+    border-width: 4px !important;
+    background-color:rgb(41, 41, 41)
+}
+
+.Guerreros {
+    text-shadow: 2px 2px 2px rgba(255, 196, 32, 0.9);
+}
+
+.espada { /*Emoji de espada*/
+     text-shadow: 2px 2px 2px rgba(255, 255, 255, 0.9);
+}
+
+.text-body-secondary { /*Letra z del titulo del navegador*/
+    color: #ffbc05; 
+    text-shadow: 2px 2px 2px rgba(255, 255, 255, 0.9);
+}
+
